@@ -18,14 +18,14 @@ If you see a error please make a post in the **issue tracker** and we will get r
 * **All Platforms** - Supports Local hosted & dedicated server
 * **Fully Modular** - Meaning that everything is easily configurable
 * **Modular Framework** - Systems that are bundled together for easy configurable settings and is build for high performance
-* **Debugging system** - Full logging with possiblity to output just to admins
+* **Debugging system** - Full logging with possibility to output just to admins
 * **Large Library** - Large Library of Functions
 
 ## Basic Modules
 (For full list go to modules folder)
-* **Enviorment** - Set enviorment parameters from mission lobby, with advanced weather effects
-* **Gear** - Easy to use gear system for Units and Vehicles, AI units will Automaticly be assigend gear acording to their role and side
-* **HeadlessController** - Automaticly transfers units spawned through either editor, scripts or zeus, With the possiblity to black-list units
-* **Performance** - Clean up script, removes vehicles units and items thats been dropped, however only if players is far enought from it
+* **Environment** - Sets environment parameters from mission lobby, with advanced weather effects
+* **Gear** - Easy to use gear system for Units and Vehicles, AI units will Automaticity be assigned gear according to their role and side
+* **HeadlessController** - Automaticity transfers units spawned through either editor, scripts or zeus, With the possibility to black-list units
+* **Performance** - Clean up script, removes vehicles units and items that's been dropped, however only if players is far enough from it
 * **Radio** - Auto detect if ACRE2 or TFAR is used and equips radios
 * **Startup** - Displays starting location, time & date. Also blocks any damage done within the first few minutes
