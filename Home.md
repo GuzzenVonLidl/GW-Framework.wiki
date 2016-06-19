@@ -1,0 +1,30 @@
+# Introduction
+This framework is made as a tool for Guerrillas of Liberation with the intent to make anyone capable of creating but also mission making as easy as possible.
+
+## Code Editor
+I highly recommend using a code editor like Notepad++. It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for Arma 3 code but, setting Notepad++ language to C++ should be sufficient.
+
+http://notepad-plus-plus.org/download/
+
+## Important Note
+The Arma coding is riddled with bad & buggy code but we will try to make update it as soon as we know about it.
+If you see a error please make a post in the **issue tracker** and we will get right on it
+
+# Framework
+
+## Features
+
+* **CBA Integration** - Framework requires CBA to work because of all of its extended eventhandlers and macros
+* **Fully Modular** - Meaning that everything is easily configurable
+* **Modular Framework** - Systems that are bundled together for easy configurable settings and is build for high performance
+* **Debugging system** - Full logging with possiblity to output just to admins
+* **Large Library** - Large Library of Functions
+
+## Basic Modules
+(For full list go to modules folder)
+* **Enviorment** - Set enviorment parameters from mission lobby, with advanced weather effects
+* **Gear** - Easy to use gear system for Units and Vehicles, AI units will Automaticly be assigend gear acording to their role and side
+* **HeadlessController** - Automaticly transfers units spawned through either editor, scripts or zeus, With the possiblity to black-list units
+* **Performance** - Clean up script, removes vehicles units and items thats been dropped, however only if players is far enought from it
+* **Radio** - Auto detect if ACRE2 or TFAR is used and equips radios
+* **Startup** - Displays starting location, time & date. Also blocks any damage done within the first few minutes
