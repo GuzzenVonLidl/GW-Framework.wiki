@@ -15,6 +15,7 @@ If you see a error please make a post in the **issue tracker** and we will get r
 ## Features
 
 * **CBA Integration** - Framework requires CBA to work because of all of its extended eventhandlers and macros
+* **All Platforms** - Supports Local hosted & dedicated server
 * **Fully Modular** - Meaning that everything is easily configurable
 * **Modular Framework** - Systems that are bundled together for easy configurable settings and is build for high performance
 * **Debugging system** - Full logging with possiblity to output just to admins
