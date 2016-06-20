@@ -1,8 +1,14 @@
 # Introduction
 This framework is made as a tool for Guerrillas of Liberation with the intent to make anyone capable of creating but also mission making as easy as possible.
 
+# CBA Required
+This framework requires CBA A3 and all of this components.  
+Main reason for this is instead of having infinite loops that runs all the time, CBA have created awesome eventhandlers for all sort of events for performance, same thing goes for macros
+
 ## Code Editor
-I highly recommend using a code editor like Notepad++. It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for Arma 3 code but, setting Notepad++ language to C++ should be sufficient.
+I highly recommend using a code editor like Notepad++.  
+It will help you spot errors in your code by using syntax highlighting.  
+You can download a plugin for Notepad++ that is specifically made for Arma 3 code but, setting Notepad++ language to C++ should be sufficient.
 
 http://notepad-plus-plus.org/download/
 
@@ -14,7 +20,7 @@ If you see a error please make a post in the **issue tracker** and we will get r
 
 ## Features
 
-* **CBA Integration** - Framework requires CBA to work because of all of its extended eventhandlers and macros
+* **CBA Integration** - Built with CBA eventhandlers and macros for maximum performance
 * **All Platforms** - Supports Local hosted & dedicated server
 * **Fully Modular** - Meaning that everything is easily configurable
 * **Modular Framework** - Systems that are bundled together for easy configurable settings and is build for high performance
