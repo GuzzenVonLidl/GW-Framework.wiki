@@ -28,7 +28,7 @@ If you see a error please make a post in the **issue tracker** and we will get r
 
 ### Basic Modules
 (For full list go to modules folder)
-* **Environment** - Sets environment parameters from mission lobby, with advanced weather effects
+* **Environment** - Sets environment parameters from mission lobby, with advanced weather effects such as deadly lightning
 * **Gear** - Extremely fast and Easy to use gear system for Units and Vehicles.  
 AI units will automaticity be assigned gear according to their role and side.
 * **HeadlessController** - Automaticity transfers units spawned through either editor, scripts or zeus, With the possibility to black-list units
