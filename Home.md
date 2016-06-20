@@ -1,7 +1,7 @@
 # Introduction
 This framework is made as a tool for Guerrillas of Liberation with the intent to make anyone capable of creating but also mission making as easy as possible.
 
-# CBA Required
+## CBA Required
 This framework requires CBA A3 and all of this components.  
 Main reason for this is instead of having infinite loops that runs all the time, CBA have created awesome eventhandlers for all sort of events for performance, same thing goes for macros
 
@@ -14,11 +14,10 @@ http://notepad-plus-plus.org/download/
 
 ## Important Note
 The Arma coding is riddled with bad & buggy code but we will try to make update it as soon as we know about it.
-If you see a error please make a post in the **issue tracker** and we will get right on it
-
+If you see a error please make a post in the **issue tracker** and we will get right on it.
 # Framework
 
-## Features
+### Features
 
 * **CBA Integration** - Built with CBA eventhandlers and macros for maximum performance
 * **All Platforms** - Supports Local hosted & dedicated server
@@ -27,7 +26,7 @@ If you see a error please make a post in the **issue tracker** and we will get r
 * **Debugging system** - Full logging with possibility to output just to admins
 * **Large Library** - Large Library of Functions
 
-## Basic Modules
+### Basic Modules
 (For full list go to modules folder)
 * **Environment** - Sets environment parameters from mission lobby, with advanced weather effects
 * **Gear** - Easy to use gear system for Units and Vehicles, AI units will Automaticity be assigned gear according to their role and side
