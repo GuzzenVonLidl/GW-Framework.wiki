@@ -11,21 +11,15 @@ This framework is made as a mission making tool for Guerrillas of Liberation wit
 * [Creating your own module] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
 * [Debugging] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
 
-## CBA Required
+
+### CBA Required
 This framework requires CBA A3 and all of this components.  
 Main reason for this is instead of having infinite loops that runs all the time, CBA have created awesome eventhandlers for all sort of events for performance, same thing goes for macros
 
-## Code Editor
-I highly recommend using a code editor like Notepad++.  
-It will help you spot errors in your code by using syntax highlighting.  
-You can download a plugin for Notepad++ that is specifically made for Arma 3 code but, setting Notepad++ language to C++ should be sufficient.
 
-http://notepad-plus-plus.org/download/
-
-## Important Note
+### Important Note
 The Arma coding is riddled with bad & buggy code but we will try to make update it as soon as we know about it.
 If you see a error please make a post in the **issue tracker** and we will get right on it.
-# Framework
 
 ### Features
 
