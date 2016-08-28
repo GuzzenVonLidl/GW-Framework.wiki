@@ -1,5 +1,15 @@
-# Introduction
-This framework is made as a tool for Guerrillas of Liberation with the intent to make anyone capable of creating but also mission making as easy as possible.
+This framework is made as a mission making tool for Guerrillas of Liberation with the intent to make anyone capable of creating but also mission making as easy as possible.
+
+### [Getting Started] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
+* [Before you start editing] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#Recommended-Tools)
+* [Copy Files] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#file-setup)
+* [Placing your Units] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
+* [Changing Settings] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
+
+### [For Developers] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
+* [About Macros] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
+* [Creating your own module] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
+* [Debugging] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
 
 ## CBA Required
 This framework requires CBA A3 and all of this components.  
