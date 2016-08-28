@@ -14,11 +14,27 @@ Correct naming of mission is used for sorting in done in 4 stages:
 **NOTE**: You should include spectators, game masters and headless clients to this list
 * Name - simply just name of it, if its in multiple parts add a in the end numbers
 * Island - Name of island that the mission is played in.   
-**NOTE**: this is only used when naming the **mission folder** also you can **not use space and have use _ instead**
+**NOTE**:   
+This is only used when naming the **mission folder** also you can **not use space and have use _ instead**.   
+Community made maps will often use a different name.   
 
 Examples:
-*in-game: CO12 Example Mission I
-*mission folder: CO12_Example_Mission_I.Altis
+* in-game: CO12 Example Mission I
+* mission folder: CO12_Example_Mission_I.Altis
+
+####How do I know the get correct name for the island?  
+From inside the 3den editor, navigate to top left corner of the screen and select the drop-down menu Tools, under that Open up the debug Console.
+```C++
+systemChat worldName;        // Will Display current Island
+copyToClipboard worldName;   // Will Copy name current Island
+```
+
+Examples for this:
+* Altis - will return "Altis" because its a official island created for Arma 3
+* Proving Grounds - from CUP Mod will return "ProvingGrounds_PMC"
+* Everon - from CUP Mod will return "eden"
+* Nogova - from CUP Mod will return "noe"
+
 
 
 ### Copy Files
