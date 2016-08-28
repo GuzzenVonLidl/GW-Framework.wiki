@@ -16,7 +16,7 @@ Correct naming of mission is used for sorting in done in 4 stages:
 * Island - Name of island that the mission is played in.   
 **NOTE**:   
 This is only used when naming the **mission folder** also you can **not use space and have use _ instead**.   
-Community made maps will often use a different name.   
+[Community made maps will often use a different name](https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#how-do-i-know-the-get-correct-name-for-the-island).   
 
 Examples:
 * in-game: CO12 Example Mission I
