@@ -3,8 +3,6 @@ This framework is made as a mission making tool for Guerrillas of Liberation wit
 ### [Getting Started] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
 * [Before you start editing] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#Recommended-Tools)
 * [Mission Environment] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#Mission-Environment)
-* [Copy Files] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#copy-files)
-* [Placing your Units] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#placing-your-units)
 * [Changing Settings] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#changing-settings)
 
 
