@@ -1,16 +1,14 @@
 This framework is made as a mission making tool for Guerrillas of Liberation with the intent to make anyone capable of creating but also mission making as easy as possible.
 
-### [Getting Started] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
-* [Before you start editing] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#Recommended-Tools)
-* [Mission Environment] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#Mission-Environment)
-* [Changing Settings] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#changing-settings)
+### [[Changing Settings|Getting-Started]]
+* [[Before you start editing|Getting Started#Recommended-Tools]]
+* [[Mission Environment|Getting Started#Mission Environment]]
+* [[Changing Settings|Getting Started#changing-settings]]
 
-
-### [For Developers] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Developers)
-* [About Macros] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Macros)
-* [Creating your own module] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Developers)
-* [Debugging] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Developers)
-
+### [[For Developers|Developers]]
+* [[About Macros|Macros]]
+* [[Creating your own module|Developers]]
+* [[Debugging|Developers]]
 
 ### CBA Required
 This framework requires CBA A3 and all of this components.  
