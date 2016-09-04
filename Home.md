@@ -9,7 +9,7 @@ This framework is made as a mission making tool for Guerrillas of Liberation wit
 
 
 ### [For Developers] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
-* [About Macros] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
+* [About Macros] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Macros)
 * [Creating your own module] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
 * [Debugging] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
 
