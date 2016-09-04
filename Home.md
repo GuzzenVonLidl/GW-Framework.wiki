@@ -6,10 +6,10 @@ This framework is made as a mission making tool for Guerrillas of Liberation wit
 * [Changing Settings] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started#changing-settings)
 
 
-### [For Developers] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
+### [For Developers] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Developers)
 * [About Macros] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Macros)
-* [Creating your own module] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
-* [Debugging] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Getting-Started)
+* [Creating your own module] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Developers)
+* [Debugging] (https://github.com/GuzzenVonLidl/GW-Framework/wiki/Developers)
 
 
 ### CBA Required
