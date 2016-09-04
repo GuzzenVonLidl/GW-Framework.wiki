@@ -36,7 +36,12 @@ Examples for this:
 * Nogova - from CUP Mod will return "noe"
 
 
-
-### Copy Files
-### Placing your Units
 ### Changing Settings
+Settings are not available until you have first loaded in to the mission and back to the editor.  
+Once that is done you are free to change settings when ever you want to from the editor, mission or on a server.  
+Select from the drop down menu what you want to change and your good.  
+* 3den - Toolbar > Settings > Game Options(Addons) or use Shortcut Ctrl + Alt + S
+* Briefing screen > Configure Addons
+* Mission - Main menu > Options > Game > Configure Addons  
+
+NOTE: There might be more then just framework settings in this list
