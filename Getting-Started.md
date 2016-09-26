@@ -11,7 +11,7 @@ If you download the repository directly you will download the dev/unstable versi
 Correct naming of mission is used for sorting in done in 4 stages:
 * GameMode - Type of game mode usually shortened, Coop is CO, Team vs Team is TVT, Escape and Evade is EE
 * Player Count - Whats the max player count for this mission,  
-**NOTE**: You should include spectators, game masters and headless clients to this list
+**NOTE**: You should not include spectators, game masters and headless clients to this list
 * Name - simply just name of it, if its in multiple parts add a in the end numbers
 * Island - Name of island that the mission is played in.   
 **NOTE**:   
