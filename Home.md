@@ -36,5 +36,3 @@ If you see a error please make a post in the **issue tracker** and we will get r
 AI units will automaticity be assigned gear according to their role and side.
 * **HeadlessController** - Automaticity transfers units spawned through either editor, scripts or zeus, With the possibility to black-list units
 * **Performance** - Clean up script, removes vehicles units and items that's been dropped, however only if players is far enough from it
-* **Radio** - Auto detect if ACRE2 or TFAR is used and equips radios
-* **Startup** - Displays starting location, time & date. Also blocks any damage done within the first few minutes
