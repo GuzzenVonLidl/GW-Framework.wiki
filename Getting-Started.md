@@ -36,6 +36,11 @@ Examples for this:
 * Nogova - from CUP Mod will return "noe"
 
 
+### Naming The Mission
+Changing the mission name, author, game mode, loading screen etc...  
+Can all be done through the editor, however that may take some time since they are all in different sub menus, to solve this issue this framework also allows easy changing in the description.ext, you will find these settings at the top, follow instructions found there.
+
+
 ### Changing Settings
 Settings are not available until you have first loaded in to the mission and back to the editor.  
 Once that is done you are free to change settings when ever you want to from the editor, mission or on a server.  
