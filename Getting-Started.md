@@ -49,4 +49,5 @@ Select from the drop down menu what you want to change and your good.
 * Briefing screen > Configure Addons
 * Mission - Main menu > Options > Game > Configure Addons  
 
-NOTE: There might be more then just framework settings in this list
+NOTE: There might be more then just framework settings in this list  
+More Info about [CBA Settings menu](https://github.com/CBATeam/CBA_A3/wiki/Settings-System)
