@@ -43,6 +43,10 @@ Can all be done through the editor, however that may take some time since they a
 
 ### Changing Settings
 Settings are not available until you have first loaded in to the mission and back to the editor.  
+Once the settings are initialized you have to go to description.ext and find `ResetSettings = TRUE;`  
+Change it to `ResetSettings = FALSE;` Note only lowercase is not acceptable.  
+
+
 Once that is done you are free to change settings when ever you want to from the editor, mission or on a server.  
 Select from the drop down menu what you want to change and your good.  
 * 3den - Toolbar > Settings > Game Options(Addons) or use Shortcut Ctrl + Alt + S
