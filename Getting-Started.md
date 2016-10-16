@@ -42,16 +42,36 @@ Can all be done through the editor, however that may take some time since they a
 
 
 ### Changing Settings
-Settings are not available until you have first loaded in to the mission and back to the editor.  
-Once the settings are initialized you have to go to description.ext and find `ResetSettings = TRUE;`  
-Change it to `ResetSettings = FALSE;` Note only lowercase is not acceptable.  
-
-
+Settings might not be available when loading the editor.  
+To fix this simply load in to the mission and then go back to the editor.  
 Once that is done you are free to change settings when ever you want to from the editor, mission or on a server.  
 Select from the drop down menu what you want to change and your good.  
+
+NOTE: there are 3 "tabs" Client, Server & Mission, using the wrong tab will result in some settings not be synced.  
+When in the editor always select the "mission tab".  
+When changing settings and want to force it on all players, select the "server tab".  
+
+####How to accesses the menu:  
 * 3den - Toolbar > Settings > Game Options(Addons) or use Shortcut Ctrl + Alt + S
 * Briefing screen > Configure Addons
 * Mission - Main menu > Options > Game > Configure Addons  
 
+
+####Reset Settings
+* Go to description.ext and change `ResetSettings` to TRUE
+* `ResetSettings = TRUE;` (NOTE: All UPPERCASE)
+* Load in to the mission and then back to the editor
+* Go back to description.ext and change `ResetSettings` to FALSE
+* `ResetSettings = FALSE;` (NOTE: All UPPERCASE)
+
 NOTE: There might be more then just framework settings in this list  
 More Info about [CBA Settings menu](https://github.com/CBATeam/CBA_A3/wiki/Settings-System)
+
+
+
+### Updating a mission
+First off, Updating will not break your mission, only case this would be is if you manually edit the framework
+* Replace both folders(Core & Modules)
+* Replace description.ext (You will have to re-write the mission name, description etc)
+NOTE: Some updates will not require the replacement of description however it will be specified in the changelog
+* Reconfigure [[Settings|Getting Started#changing-settings]]
