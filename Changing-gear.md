@@ -19,7 +19,7 @@ NOTE: if the file does not exist game will not only fail to load it but will for
   
 ### Using custom unit loadout for a faction
 You should avoid editing Default.sqf as much as possible because every faction is using this, this includes AI units.  
-To fix this you need to create a copy of Default.sqf and edit the faction that will be using your custom loadout file.
+To fix this you need to create a copy of Default.sqf and edit the faction that will be using your custom loadout file.  
 ![](http://i1348.photobucket.com/albums/p734/masteofkills/gear_loadout_zpsyqkeolbg.png)
 * Make sure the name of the case matches your _loadoutFile in your classname file  
 NOTE: if the file does not exist game will not only fail to load it but will force exit the game
