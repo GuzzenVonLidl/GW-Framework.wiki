@@ -42,7 +42,7 @@ Can all be done through the editor, however that may take some time since they a
 
 
 ### Changing Settings
-![](http://i1348.photobucket.com/albums/p734/masteofkills/optionMenut_zpsnh5fjjug.gif)  
+![](http://i1348.photobucket.com/albums/p734/masteofkills/GW%20Wiki/optionMenut_zpsnh5fjjug.gif)  
 Settings might not be available when loading the editor.  
 To fix this simply load in to the mission and then go back to the editor.  
 Once that is done you are free to change settings when ever you want to from the editor, mission or on a server.  
