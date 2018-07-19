@@ -1,8 +1,8 @@
 This framework is made as a mission making tool for Guerrillas of Liberation with the intent to make anyone capable of creating but also mission making as easy as possible.
 
 ### [[Getting Started|Getting-Started]]
-* [[Before you start editing|Getting Started#Recommended-Tools]]
-* [[Naming|Getting Started#Naming-The-Mission]]
+* [[Before you start editing|Getting Started]]
+* [[Naming|Getting Started#naming-the-mission]]
 * [[Changing Settings|Getting Started#changing-settings]]
 
 ### [[For Developers|Developers]]
