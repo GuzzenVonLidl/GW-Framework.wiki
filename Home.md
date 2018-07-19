@@ -2,7 +2,6 @@ This framework is made as a mission making tool for Guerrillas of Liberation wit
 
 ### [[Getting Started|Getting-Started]]
 * [[Before you start editing|Getting Started#Recommended-Tools]]
-* [[Mission Environment|Getting Started#Mission Environment]]
 * [[Naming|Getting Started#Naming-The-Mission]]
 * [[Changing Settings|Getting Started#changing-settings]]
 
