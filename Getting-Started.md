@@ -41,6 +41,15 @@ Examples for this:
 * Everon - from CUP Mod will return "eden"
 * Nogova - from CUP Mod will return "noe"
 
+This is the default description.ext file and you need to edit the ones shown.<br/>
+<br/>
+![](https://i.imgur.com/AoxbzQ1.png)
+<br/><br/>
+This is how it should look when you are ready to publish your mission.<br/>
+By default the framework will take a randomized picture but it can be overwritten to a specific image, by switching the "//" line on line 23-24.<br/>
+
+![](https://i.imgur.com/JxLU8ht.png)
+<br/><br/><br/>
 
 ### Changing Settings
 ![](https://i.imgur.com/RcbNiOL.gif)
