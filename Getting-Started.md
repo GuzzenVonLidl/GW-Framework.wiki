@@ -8,6 +8,10 @@ I highly recommend using a custom code editor, most people use [Notepad++](http:
 Latest stable version can be found [here](https://github.com/GuzzenVonLidl/GW-Framework/releases).   
 If you download the repository directly you will download the dev/unstable version.  
 
+### Naming The Mission
+Changing the mission name, author, game mode, loading screen etc...  
+Can all be done through the editor, however that may take some time since they are all in different sub menus, to solve this issue this framework also allows easy changing in the description.ext, you will find these settings at the top, follow instructions found there.
+
 Correct naming of mission is used for sorting in done in 4 stages:
 * GameMode - Type of game mode usually shortened, Coop is CO, Team vs Team is TVT, Escape and Evade is EE
 * Player Count - Whats the max player count for this mission,  
@@ -22,7 +26,7 @@ Examples:
 * in-game: CO12 Example Mission I
 * mission folder: CO12_Example_Mission_I.Altis
 
-####How do I know the get correct name for the island?  
+#### How do I know the get correct name for the island?  
 From inside the 3den editor, navigate to top left corner of the screen and select the drop-down menu Tools, under that Open up the debug Console.
 ```C++
 systemChat worldName;        // Will Display current Island
@@ -34,11 +38,6 @@ Examples for this:
 * Proving Grounds - from CUP Mod will return "ProvingGrounds_PMC"
 * Everon - from CUP Mod will return "eden"
 * Nogova - from CUP Mod will return "noe"
-
-
-### Naming The Mission
-Changing the mission name, author, game mode, loading screen etc...  
-Can all be done through the editor, however that may take some time since they are all in different sub menus, to solve this issue this framework also allows easy changing in the description.ext, you will find these settings at the top, follow instructions found there.
 
 
 ### Changing Settings
