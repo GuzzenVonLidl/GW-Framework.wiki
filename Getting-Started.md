@@ -1,12 +1,14 @@
-## Recommended-Tools
-I highly recommend using a custom code editor, most people use [Notepad++](http://notepad-plus-plus.org/) and it works, with plug-ins it will help you spot errors in your code by using syntax highlighting and that is the most impotent. However I would instead recommend using either:
-* [Poseidon Tools](https://forums.bistudio.com/topic/155514-poseidon-advanced-text-editor-for-scripts-configs/) a modified version of Sublime Text 2, created and modified by the game devs themself.
-* [Atom](https://atom.io/) with a [plugin](https://atom.io/packages/language-arma-atom) that is maintained by the [ACE devteam](http://ace3mod.com/).
-* [Mikero's Tools](https://dev.withsix.com/projects/mikero-pbodll/files) (DePbo, MakePbo, pboProject) This can really help for developers with compile and decompile pbo's.
+# GW-Framework
+Consists of a [Stable build](https://github.com/GuzzenVonLidl/GW-Framework/releases) For best experiences this should be used.<br/>There is also a unstable versions that can contain some bugs, fixes and/or improvements depending on what stage it is.<br/>This framework is also directly connected to my [GW-Addons](https://github.com/GuzzenVonLidl/GW-Addons/tree/master/addons) that adds multiple enhancments to 3den editor and you will not be able to edit missions without it.
 
-### Mission Environment
-Latest stable version can be found [here](https://github.com/GuzzenVonLidl/GW-Framework/releases).   
-If you download the repository directly you will download the dev/unstable version.  
+## Recommended-Tools
+I highly recommend using a custom code editor, most people use [Notepad++](http://notepad-plus-plus.org/) and it works, with plug-ins it will help you spot errors in your code by using syntax highlighting and that is the most impotent.<br/>However I would instead recommend using either:
+
+* [Poseidon Tools](https://forums.bistudio.com/topic/155514-poseidon-advanced-text-editor-for-scripts-configs/) a modified version of Sublime Text 2, created and modified by the game devs themself.<br/>This is the one I use and highly recommend it.
+
+* [Atom](https://atom.io/) with a [plugin](https://atom.io/packages/language-arma-atom) that is maintained by the [ACE devteam](http://ace3mod.com/).
+
+* [Mikero's Tools](https://dev.withsix.com/projects/mikero-pbodll/files) (DePbo, MakePbo, pboProject) For advanced Users this can really help for developers with compile and decompile pbo's.
 
 ### Naming The Mission
 Changing the mission name, author, game mode, loading screen etc...  
