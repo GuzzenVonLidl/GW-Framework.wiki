@@ -12,7 +12,7 @@ I highly recommend using a custom code editor, most people use [Notepad++](http:
 
 ### Naming The Mission
 Changing the mission name, author, game mode, loading screen etc...  
-Can all be done through the editor, however that may take some time since they are all in different sub menus, to solve this issue this framework also allows easy changing in the description.ext, you will find these settings at the top, follow instructions found there.
+Can all be done through the editor, however that may take some time since they are all in different sub menus, to solve this issue this framework also allows easy changing in the [[description.ext|Getting Started#description.ext]], you will find these settings at the top, follow instructions found there.
 
 Correct naming of mission is used for sorting in done in 4 stages:
 * GameMode - Type of game mode usually shortened, Coop is CO, Team vs Team is TVT, Escape and Evade is EE
@@ -41,7 +41,9 @@ Examples for this:
 * Everon - from CUP Mod will return "eden"
 * Nogova - from CUP Mod will return "noe"
 
+### Description.ext
 This is the default description.ext file and you need to edit the ones shown.<br/>
+NOTE: Because of Arma limitation after changing any these settings you need to restart the mission.<br/>
 <br/>
 ![](https://i.imgur.com/AoxbzQ1.png)
 <br/><br/>
